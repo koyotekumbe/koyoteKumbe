@@ -1,0 +1,32 @@
+//Media Queries
+//@import "_media_queries.scss";
+*,
+*::before,
+*::after {
+	//border: 1px dashed orange;
+}
+
+
+/* ================================
+		INICIAN MÓDULOS
+=================================*/
+/* -------- base --------*/
+//@import "_fuentes.scss";
+
+/* -------- nav --------*/
+@import "_nav.scss";
+
+/* -------- Home --------*/
+@import "_home.scss";
+
+/* -------- koyote kumbe --------*/
+// @import "_koyoteKumbe.scss";
+
+/* -------- conciertos --------*/
+// @import "_conciertos.scss";
+
+/* -------- contáctanos --------*/
+// @import "_contactanos.scss";
+
+/* -------- footer --------*/
+@import "_footer.scss";
