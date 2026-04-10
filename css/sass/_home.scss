@@ -1,6 +1,3 @@
-$blanco-hueso: #f4ece1;
-$negro: #232221;
-
 .home {
   position: relative;
   height: 100vh;
@@ -9,8 +6,7 @@ $negro: #232221;
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: $negro;
-
+  z-index: 1;
   //
   &-media {
     position: absolute;

@@ -5,19 +5,7 @@ Inicia Normalize
 *::before,
 *::after {
   box-sizing: inherit;
-}
-
-html {
-  -ms-text-size-adjust: 100%;
-  -webkit-text-size-adjust: 100%;
-  box-sizing: border-box;
-  background-color: #232221;
-}
-
-body {
-  margin: 0;
-  font-size: 18px;
-  font-family: "Poppins", sans-serif;
+  /*
   --navy: rgba(0, 7, 36, 1);
   --anaranjado: #e62117;
   --melon: rgba(255, 44, 53, 1);
@@ -31,13 +19,26 @@ body {
   --a: rgba(96, 96, 96, 1);
   --b: rgba(59, 59, 59, 1);
   --oxford: rgba(38, 38, 38, 1);
-  --profundo: rgba(23, 23, 23, 1);
+  
   --ahuesadoTransparente: rgba(237, 239, 244, 0.5);
   --tenueTransparente: rgba(129, 129, 129, 0.5);
   --oxfordTransparente: rgba(38, 38, 38, 0.5);
   --profundoTransparente: rgba(23, 23, 23, 0.5);
   --navyTransparente: rgba(0, 7, 36, 0.5);
-  /*--sombra*/
+  --sombra*/
+}
+
+
+html {
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
 }
 
 article,

@@ -1,17 +1,24 @@
 //Media Queries
 //@import "_media_queries.scss";
+$ahuesado: rgb(244, 236, 225);
+$profundo: rgb(35, 34, 33);
+
 *,
 *::before,
 *::after {
 	//border: 1px dashed orange;
+	color: $ahuesado;
 }
 
+html {
+	background-color: $profundo;
+}
 
 /* ================================
 		INICIAN MÓDULOS
 =================================*/
 /* -------- base --------*/
-//@import "_fuentes.scss";
+@import "_fonts.scss";
 
 /* -------- nav --------*/
 @import "_nav.scss";
@@ -20,7 +27,7 @@
 @import "_home.scss";
 
 /* -------- koyote kumbe --------*/
-// @import "_koyoteKumbe.scss";
+@import "_koyoteKumbe.scss";
 
 /* -------- conciertos --------*/
 // @import "_conciertos.scss";

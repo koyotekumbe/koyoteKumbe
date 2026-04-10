@@ -1,4 +1,16 @@
 @charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+*,
+*::before,
+*::after {
+  color: rgb(244, 236, 225);
+}
+
+html {
+  background-color: rgb(35, 34, 33);
+}
+
 /* ================================
 		INICIAN MÓDULOS
 =================================*/
@@ -67,7 +79,7 @@
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
-  background-color: #232221;
+  z-index: 1;
 }
 .home-media {
   position: absolute;
@@ -141,6 +153,859 @@
 }
 
 /* -------- koyote kumbe --------*/
+.semblanza {
+  width: 100%;
+  height: 100%;
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr;
+  grid-template-columns: repeat(13, 1fr);
+  grid-gap: 0px;
+  -ms-grid-rows: 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr 0px 1fr;
+  grid-template-rows: repeat(15, 1fr);
+  z-index: 1;
+}
+.semblanza > *:nth-child(1) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(2) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(3) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(4) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(5) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(6) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(7) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(8) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(9) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(10) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(11) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(12) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(13) {
+  -ms-grid-row: 1;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(14) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(15) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(16) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(17) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(18) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(19) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(20) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(21) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(22) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(23) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(24) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(25) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(26) {
+  -ms-grid-row: 3;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(27) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(28) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(29) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(30) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(31) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(32) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(33) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(34) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(35) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(36) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(37) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(38) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(39) {
+  -ms-grid-row: 5;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(40) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(41) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(42) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(43) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(44) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(45) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(46) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(47) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(48) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(49) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(50) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(51) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(52) {
+  -ms-grid-row: 7;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(53) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(54) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(55) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(56) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(57) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(58) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(59) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(60) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(61) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(62) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(63) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(64) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(65) {
+  -ms-grid-row: 9;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(66) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(67) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(68) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(69) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(70) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(71) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(72) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(73) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(74) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(75) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(76) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(77) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(78) {
+  -ms-grid-row: 11;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(79) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(80) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(81) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(82) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(83) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(84) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(85) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(86) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(87) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(88) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(89) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(90) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(91) {
+  -ms-grid-row: 13;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(92) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(93) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(94) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(95) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(96) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(97) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(98) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(99) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(100) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(101) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(102) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(103) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(104) {
+  -ms-grid-row: 15;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(105) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(106) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(107) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(108) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(109) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(110) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(111) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(112) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(113) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(114) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(115) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(116) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(117) {
+  -ms-grid-row: 17;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(118) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(119) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(120) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(121) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(122) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(123) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(124) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(125) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(126) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(127) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(128) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(129) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(130) {
+  -ms-grid-row: 19;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(131) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(132) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(133) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(134) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(135) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(136) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(137) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(138) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(139) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(140) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(141) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(142) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(143) {
+  -ms-grid-row: 21;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(144) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(145) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(146) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(147) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(148) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(149) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(150) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(151) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(152) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(153) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(154) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(155) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(156) {
+  -ms-grid-row: 23;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(157) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(158) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(159) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(160) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(161) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(162) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(163) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(164) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(165) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(166) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(167) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(168) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(169) {
+  -ms-grid-row: 25;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(170) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(171) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(172) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(173) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(174) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(175) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(176) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(177) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(178) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(179) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(180) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(181) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(182) {
+  -ms-grid-row: 27;
+  -ms-grid-column: 25;
+}
+.semblanza > *:nth-child(183) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 1;
+}
+.semblanza > *:nth-child(184) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 3;
+}
+.semblanza > *:nth-child(185) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 5;
+}
+.semblanza > *:nth-child(186) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 7;
+}
+.semblanza > *:nth-child(187) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 9;
+}
+.semblanza > *:nth-child(188) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 11;
+}
+.semblanza > *:nth-child(189) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 13;
+}
+.semblanza > *:nth-child(190) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 15;
+}
+.semblanza > *:nth-child(191) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 17;
+}
+.semblanza > *:nth-child(192) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 19;
+}
+.semblanza > *:nth-child(193) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 21;
+}
+.semblanza > *:nth-child(194) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 23;
+}
+.semblanza > *:nth-child(195) {
+  -ms-grid-row: 29;
+  -ms-grid-column: 25;
+}
+.semblanza-info {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -ms-grid-column: 2;
+  -ms-grid-column-span: 5;
+  grid-column: 2/7;
+  -ms-grid-row: 4;
+  -ms-grid-row-span: 8;
+  grid-row: 4/12;
+  width: 100%;
+  height: 100%;
+}
+.semblanza-info p {
+  font-weight: 400;
+  font-style: normal;
+  font-size: 0.9rem;
+  text-align: left;
+}
+.semblanza-info p:not(:first-child):not(:last-child) {
+  margin: 1rem 0;
+}
+.semblanza .press-kit {
+  color: rgb(244, 236, 225);
+  -ms-grid-column: 2;
+  -ms-grid-column-span: 4;
+  grid-column: 2/6;
+  -ms-grid-row: 13;
+  -ms-grid-row-span: 1;
+  grid-row: 13/14;
+  width: 100%;
+  height: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: row;
+          flex-flow: row;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+}
+.semblanza .press-kit p {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 1.25rem;
+}
+
 /* -------- conciertos --------*/
 /* -------- contáctanos --------*/
 /* -------- footer --------*/
