@@ -7,23 +7,22 @@ html(lang="es")
         link(rel="stylesheet", href="css/normalize.css")
         link(rel="stylesheet", href="css/style.css")
 
-    body    
+    body#semblanza   
         //- Menú Desktop
         nav.nav
             div.logotipo
                 a(href="index.html")
                     img.logotipo_koyote_kumbe(src="img/logotipo_koyote_kumbe.svg" alt="Descripción del SVG")
             div.menu
-                a(href="/koyoteKumbe.html") KOYOTE KUMBÉ
-                a(href="https://www.youtube.com/koyotekumbe") VIDEOS
-                a(href="/conciertos.html") CONCIERTOS
-                a(href="/contactanos.html") CONTÁCTANOS
-                
+                a#koyoteKumbe.activo(href="/koyoteKumbe.html") KOYOTE KUMBÉ
+                a#videos(href="https://www.youtube.com/koyotekumbe") VIDEOS
+                a#conciertos(href="/conciertos.html") CONCIERTOS
+                a#contacto(href="/contactanos.html") CONTÁCTANOS
+
         section.semblanza
             div.semblanza-info
                 div
                     img#descargar_koyote_kumbe(src="img/semblanza.svg" alt="Descargar Press Kit")
-
 
                 p Koyote Kumbé es un proyecto musical originario del Valle de México enfocado en la reinterpretación contemporánea de la cumbia como lenguaje sonoro de encuentro, memoria e identidad cultural.
 
@@ -33,9 +32,10 @@ html(lang="es")
                 
                 button.press-kit(type="button")
                     a(href="assets/Koyote_Kumbe_PressKit.pdf" download="custom-filename.pdf")
-                        p Press Kit
+                        p#button Press Kit
                         img#descargar_koyote_kumbe(src="img/descargar.svg" alt="Descargar Press Kit")
         //-div.hero-socials
+        
         footer.foot
             div.redes
                 a(href="https://www.tiktok.com/koyotekumbe" target="_blank")

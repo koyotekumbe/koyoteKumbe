@@ -33,6 +33,32 @@
             font-style: normal;
             font-size: 1.25rem;
             text-align: right;
+            background-image: linear-gradient($ahuesadoUnderline, $ahuesadoUnderline);
+            background-repeat: repeat-x;
+            background-size: 1px 1px;
+            background-position: 0 calc(100%);
+        }
+
+        .activo {
+            background-image: linear-gradient($ahuesado, $ahuesado);
         }
     }
 }
+
+
+
+@keyframes subrayado {
+    from {}
+
+    to {}
+}
+
+
+
+
+/* Container Queries */
+@container container (max-width: 576px) {}
+
+@container container (max-width: 992px) {}
+
+@container container (min-width: 993px) {}

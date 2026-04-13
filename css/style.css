@@ -11,6 +11,14 @@ html {
   background-color: rgb(35, 34, 33);
 }
 
+#button {
+  background-image: -webkit-gradient(linear, left top, left bottom, from(rgb(244, 236, 225)), to(rgb(244, 236, 225)));
+  background-image: linear-gradient(rgb(244, 236, 225), rgb(244, 236, 225));
+  background-repeat: repeat-x;
+  background-size: 1px 1px;
+  background-position: 0 100%;
+}
+
 /* ================================
 		INICIAN MÓDULOS
 =================================*/
@@ -62,8 +70,24 @@ html {
   font-style: normal;
   font-size: 1.25rem;
   text-align: right;
+  background-image: -webkit-gradient(linear, left top, left bottom, from(rgba(244, 236, 225, 0)), to(rgba(244, 236, 225, 0)));
+  background-image: linear-gradient(rgba(244, 236, 225, 0), rgba(244, 236, 225, 0));
+  background-repeat: repeat-x;
+  background-size: 1px 1px;
+  background-position: 0 100%;
+}
+.nav .menu .activo {
+  background-image: -webkit-gradient(linear, left top, left bottom, from(rgb(244, 236, 225)), to(rgb(244, 236, 225)));
+  background-image: linear-gradient(rgb(244, 236, 225), rgb(244, 236, 225));
 }
 
+@-webkit-keyframes subrayado {}
+
+@keyframes subrayado {}
+/* Container Queries */
+@container container (max-width: 576px) {}
+@container container (max-width: 992px) {}
+@container container (min-width: 993px) {}
 /* -------- Home --------*/
 .home {
   position: relative;
@@ -153,7 +177,7 @@ html {
 }
 
 /* -------- koyote kumbe --------*/
-body {
+#semblanza {
   background-image: url(/img/back_semblanza.webp);
   background-size: cover;
 }
@@ -208,7 +232,7 @@ body {
   text-align: left;
 }
 .semblanza-info p:nth-child(3) {
-  margin: 0.5rem 0;
+  margin: 0.75rem 0;
 }
 .semblanza .press-kit {
   color: rgb(244, 236, 225);
@@ -247,9 +271,12 @@ body {
 }
 .semblanza .press-kit a img {
   width: 1.25rem;
-  margin: 0 0 0 1rem;
+  margin: 0.5rem 0 0 0.75rem;
 }
 
+/* Container Queries */
+@container container (max-width: 576px) {}
+@container container (max-width: 992px) {}
 /* -------- conciertos --------*/
 /* -------- contáctanos --------*/
 /* -------- footer --------*/

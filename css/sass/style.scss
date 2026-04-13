@@ -1,6 +1,7 @@
 //Media Queries
 //@import "_media_queries.scss";
 $ahuesado: rgb(244, 236, 225);
+$ahuesadoUnderline: rgba(244, 236, 225, 0);
 $profundo: rgb(35, 34, 33);
 $profundoTransparente: rgba(35, 34, 33, 0.85);
 
@@ -13,6 +14,14 @@ $profundoTransparente: rgba(35, 34, 33, 0.85);
 
 html {
 	background-color: $profundo;
+}
+
+#button {
+	background-image: linear-gradient($ahuesado, $ahuesado);
+	background-repeat: repeat-x;
+	background-size: 1px 1px;
+	background-position: 0 calc(100%);
+	//animation: subrayado 0.4s ease-in-out;
 }
 
 /* ================================
