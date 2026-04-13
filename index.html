@@ -11,18 +11,23 @@
   <body>
     <nav class="nav">
       <div class="logotipo"><a href=""><img class="logotipo_koyote_kumbe" src="img/logotipo_koyote_kumbe.svg" alt="Descripción del SVG"/></a></div>
-      <div class="menu"><a href="/koyoteKumbe.html">KOYOTE KUMBÉ</a><a href="https://www.youtube.com/koyotekumbe">VIDEOS</a><a href="/conciertos.html">CONCIERTOS</a><a href="/contactanos.html">CONTÁCTANOS</a></div>
+      <div class="menu"><a id="koyoteKumbe" href="/koyoteKumbe.html">KOYOTE KUMBÉ</a><a id="videos" href="https://www.youtube.com/koyotekumbe">VIDEOS</a><a id="conciertos" href="/conciertos.html">CONCIERTOS</a><a id="contacto" href="/contactanos.html">CONTÁCTANOS</a></div>
     </nav>
-    <section class="home" id="home">
-      <div class="home-media">
-        <video class="home-video" autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline"></video>
-        <source src="assets/video-koyote.mp4" type="video/mp4"/>
-        <div class="home-carousel"></div>
-        <div class="slide active" style="background-image: url('assets/foto1.jpg')"></div>
-        <div class="slide" style="background-image: url('assets/foto2.jpg')"></div>
-      </div>
-    </section>
-    <div class="home-content"><img class="logotipo_koyote_kumbe" src="img/nombre_koyote_kumbe.svg" alt="Descripción del SVG"/></div>
+    <!--section#home.home
+    Contenedor maestro de medios
+        div.home-media
+            Opción A: Video (se activará vía JS o CSS)
+            video.home-video(autoplay muted loop playsinline)
+            source(src="assets/video-koyote.mp4" type="video/mp4")
+        
+            Opción B: Carrusel / Imagen Fija
+            div.home-carousel
+            div.slide.active(style="background-image: url('assets/foto1.jpg')")
+            div.slide(style="background-image: url('assets/foto2.jpg')")
+    
+    
+    -->
+    <section class="home-content"><img class="logotipo_koyote_kumbe" src="img/nombre_koyote_kumbe.svg" alt="Descripción del SVG"/></section>
     <footer class="foot">
       <div class="redes"><a href="https://www.tiktok.com/koyotekumbe" target="_blank"><img id="tiktok_koyote_kumbe" src="img/tiktok.svg" alt="Espacio en tiktok"/></a><a href="https://www.instagram.com/koyotekumbe" target="_blank"><img id="instagram_koyote_kumbe" src="img/instagram.svg" alt="Espacio en instagram"/></a><a href="https://www.facebook.com/koyotekumbe" target="_blank"><img id="facebook_koyote_kumbe" src="img/facebook.svg" alt="Espacio en faccebook"/></a><a href="https://www.youtube.com/koyotekumbe" target="_blank"><img id="youtube_koyote_kumbe" src="img/youtube.svg" alt="Espacio en yuotube" target="_blank"/></a></div>
     </footer>

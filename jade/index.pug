@@ -14,27 +14,27 @@ html(lang="es")
                 a(href="")
                     img.logotipo_koyote_kumbe(src="img/logotipo_koyote_kumbe.svg" alt="Descripción del SVG")
             div.menu
-                a(href="/koyoteKumbe.html") KOYOTE KUMBÉ
-                a(href="https://www.youtube.com/koyotekumbe") VIDEOS
-                a(href="/conciertos.html") CONCIERTOS
-                a(href="/contactanos.html") CONTÁCTANOS
+                a#koyoteKumbe(href="/koyoteKumbe.html") KOYOTE KUMBÉ
+                a#videos(href="https://www.youtube.com/koyotekumbe") VIDEOS
+                a#conciertos(href="/conciertos.html") CONCIERTOS
+                a#contacto(href="/contactanos.html") CONTÁCTANOS
                 
 
-        section#home.home
-            //- Contenedor maestro de medios
-            div.home-media
-                //- Opción A: Video (se activará vía JS o CSS)
-                video.home-video(autoplay muted loop playsinline)
-                source(src="assets/video-koyote.mp4" type="video/mp4")
+        //section#home.home
+            Contenedor maestro de medios
+                div.home-media
+                    Opción A: Video (se activará vía JS o CSS)
+                    video.home-video(autoplay muted loop playsinline)
+                    source(src="assets/video-koyote.mp4" type="video/mp4")
                 
-                //- Opción B: Carrusel / Imagen Fija
-                div.home-carousel
-                div.slide.active(style="background-image: url('assets/foto1.jpg')")
-                div.slide(style="background-image: url('assets/foto2.jpg')")
+                    Opción B: Carrusel / Imagen Fija
+                    div.home-carousel
+                    div.slide.active(style="background-image: url('assets/foto1.jpg')")
+                    div.slide(style="background-image: url('assets/foto2.jpg')")
 
 
         //- Contenido central
-        div.home-content
+        section.home-content
             img.logotipo_koyote_kumbe(src="img/nombre_koyote_kumbe.svg" alt="Descripción del SVG")
 
 
